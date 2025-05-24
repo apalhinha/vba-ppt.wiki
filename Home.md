@@ -1,4 +1,4 @@
-Welcome to the vba-ppt wiki!
+Welcome to the vba-ppt wiki.
 
 AdjustArrows()
 Convert curve Bezier lines into streamlined arrows
